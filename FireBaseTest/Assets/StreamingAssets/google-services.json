@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "490519142203",
+    "firebase_url": "https://gimalfirebasetest-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "gimalfirebasetest",
+    "storage_bucket": "gimalfirebasetest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490519142203:android:defec5fe5a44e38f22211e",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.FireBaseTest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjQMEngteEUGwB5Dqtfx1i4H0iMBCPizU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
