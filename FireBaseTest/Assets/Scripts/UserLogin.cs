@@ -2,7 +2,6 @@ using Firebase.Database;
 using PimDeWitte.UnityMainThreadDispatcher;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 
 public class UserLogin : MonoBehaviour
 {
@@ -12,6 +11,10 @@ public class UserLogin : MonoBehaviour
 
     [SerializeField] InputField NickNameInput;
     [SerializeField] Text checkText;
+
+    [SerializeField] GameObject loginCanvas;
+    [SerializeField] GameObject shopCanvas;
+    [SerializeField] GameObject inventoryCanvas;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -65,12 +68,12 @@ public class UserLogin : MonoBehaviour
                 dispatcher.Enqueue(() =>
                 {
                     PlayerPrefs.SetString("UserKey", userKey);
-                    PlayerPrefs.SetString("UserKey", nickName);
+                    PlayerPrefs.SetString("UserNickName", nickName);
                     PlayerPrefs.Save();
 
                     checkText.text = "로그인 성공";
 
-                    Invoke(nameof(LoadNextScene), 1f);
+                    Invoke(nameof(OpenCanvas), 1f);
                 });
                 break;
             }
@@ -79,8 +82,11 @@ public class UserLogin : MonoBehaviour
 
     }
 
-    private void LoadNextScene()
+    private void OpenCanvas()
     {
-        SceneManager.LoadScene("ShopScene"); 
+        loginCanvas.SetActive(false); 
+        shopCanvas.SetActive(true);
+        inventoryCanvas.SetActive(true);
+        
     }
 }

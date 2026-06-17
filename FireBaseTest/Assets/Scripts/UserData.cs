@@ -22,7 +22,7 @@ public class UserData
     public UserData(string nickName)
     {
         NickName = nickName;
-        Coin = 861210;
+        Coin = 8612;
         Score = 0;
 
         Dictionary<string, bool> unitList = new Dictionary<string, bool>();
